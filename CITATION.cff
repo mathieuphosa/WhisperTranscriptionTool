@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you want to cite this script (not mandatory), please cite it as below."
+authors:
+- family-names: "Pepin"
+  given-names: "Gaspard"
+- family-names: "Phosanarack"
+  given-names: "Mathieu"
+  orcid: "https://orcid.org/0009-0003-2262-6151"
+title: "Whisper transcription tool"
+version: 0.3
+date-released: 2026-06-30
+url: "https://github.com/mathieuphosa/WhisperTranscriptionTool"
